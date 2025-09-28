@@ -1,0 +1,12 @@
+Env:
+REDIS_CLIENT=predis
+REDIS_HOST=127.0.0.1
+REDIS_PORT=6379
+
+composer require predis/predis
+
+docker-compose up -d
+
+docker exec -it laravel_redis redis-cli ping
+
+
